@@ -10,7 +10,7 @@ Projeto da UC **Ambientes de Desenvolvimento Colaborativo**, ISE, Universidade d
 |---|---|---|
 | Micael Gonçalves | 94122 | Scrum Master |
 | Gabriel Parreira | 94127 | Product Owner |
-| Danny Cortez | 94141 | Developer |
+| Danny Cortez | 94880 | Developer |
 
 ## Índice da wiki
 
